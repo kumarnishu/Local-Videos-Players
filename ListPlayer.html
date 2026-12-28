@@ -15,7 +15,8 @@
     .app{width:min(1500px,100%);margin:0 auto;padding:24px clamp(14px,3vw,40px) 40px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,390px);align-items:start;gap:22px}
     .player-column{min-width:0}.player-card,.playlist{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1b1c22,#15161a);box-shadow:0 18px 60px #0003}.player-card{overflow:hidden}.screen{position:relative;display:grid;place-items:center;aspect-ratio:16/9;min-height:240px;background:#050506}.screen video{display:none;width:100%;height:100%;object-fit:contain;background:#050506}.empty{max-width:460px;padding:32px;text-align:center}.empty-mark{width:58px;height:58px;margin:0 auto 16px;display:grid;place-items:center;border:1px solid #554b82;border-radius:18px;background:#29243c;color:#c5baff;font-size:23px}.empty h2{margin:0 0 8px;font-size:20px}.empty p{margin:0;color:var(--muted);font-size:13px}.progress{height:3px;background:#303039}.progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .15s linear}
     .track-info{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 20px}.track-copy{min-width:0}.track-copy h2{margin:0 0 3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}.track-copy p{margin:0;color:var(--muted);font-size:12px}.controls{display:flex;flex:none;align-items:center;gap:8px}.control{width:40px;height:40px;border:1px solid #383943;border-radius:12px;background:#25262d;color:#f4f2ff;cursor:pointer}.control:hover{background:#33333d}.control.play{width:46px;height:46px;border:0;background:var(--accent);color:#171421;font-size:17px}
-    .player-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.button{min-height:40px;padding:9px 14px;border:1px solid #41414a;border-radius:11px;background:#24252c;color:#eeeefa;font-weight:600;cursor:pointer}.button:hover{background:#303139}.button.primary{border-color:transparent;background:var(--accent);color:#181522}.button.primary:hover{background:#b9afff}.hint{margin:12px 2px 0;color:#888a95;font-size:12px}
+    .hint{margin:12px 2px 0;color:#888a95;font-size:12px}
+    .source-dialog{width:min(380px,calc(100vw - 32px));padding:24px;border:1px solid #44434f;border-radius:18px;background:#1b1c22;color:#f6f5fa;box-shadow:0 24px 80px #000b}.source-dialog::backdrop{background:#050507b8;backdrop-filter:blur(5px)}.source-dialog h2{margin:0 0 6px;font-size:19px}.source-dialog p{margin:0 0 18px;color:var(--muted);font-size:13px}.source-options{display:grid;gap:10px}.source-option,.source-cancel{min-height:44px;padding:10px 14px;border:1px solid #41414a;border-radius:11px;background:#26272f;color:#f4f2ff;font-weight:600;text-align:left;cursor:pointer}.source-option:hover,.source-cancel:hover{background:#353640}.source-option.primary{border-color:transparent;background:var(--accent);color:#181522}.source-option.primary:hover{background:#b9afff}.source-cancel{width:100%;margin-top:12px;text-align:center}
     .playlist{position:sticky;top:calc(var(--topbar) + 16px);max-height:calc(100dvh - var(--topbar) - 32px);min-height:360px;display:flex;flex-direction:column;overflow:hidden}.playlist-head{flex:none;padding:17px 17px 14px;border-bottom:1px solid var(--line);background:#191a1ff2;backdrop-filter:blur(14px)}.playlist-title{display:flex;align-items:center;justify-content:space-between;gap:10px}.playlist-title h2{margin:0;font-size:17px}.count{padding:3px 9px;border:1px solid #464052;border-radius:99px;background:#292538;color:#d0c8ff;font-size:11px}.folder-name{margin:4px 0 13px;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.playlist-tools{display:grid;grid-template-columns:1fr auto;gap:8px}.search-wrap{position:relative;min-width:0}.search-icon{position:absolute;left:11px;top:8px;color:#a6a6af;pointer-events:none}.search{width:100%;height:38px;padding:0 11px 0 32px;border:1px solid #3b3c45;border-radius:10px;outline:none;background:#222329;color:#f4f3f8;font-size:12px}.search:focus{border-color:#9b8cff;box-shadow:0 0 0 3px #9b8cff20}.search::placeholder{color:#858691}.shuffle{height:38px;padding:0 11px;border:1px solid #3b3c45;border-radius:10px;background:#25252d;color:#eeeefa;cursor:pointer;font-size:12px;font-weight:600}.shuffle:hover{background:#33333c}
     .list{min-height:0;overflow:auto;padding:8px;scrollbar-color:#4a4b55 transparent;scrollbar-width:thin}.item{width:100%;display:flex;align-items:center;gap:11px;margin:0 0 5px;padding:9px;border:1px solid transparent;border-radius:12px;background:transparent;color:#efeff5;text-align:left;cursor:pointer}.item:hover{background:#24252c}.item.active{border-color:#544d76;background:#2a2736}.thumb{position:relative;display:grid;flex:none;width:92px;height:58px;place-items:center;overflow:hidden;border:1px solid #3b3c45;border-radius:8px;background:#25262c;color:#b1b1ba;font-size:10px}.thumb canvas{display:block;width:100%;height:100%;object-fit:cover}.thumb .duration{position:absolute;right:4px;bottom:4px;padding:1px 4px;border-radius:4px;background:#050506d9;color:#fff;font-size:10px}.item-copy{min-width:0;flex:1}.item-name{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;line-clamp:2;-webkit-line-clamp:2;overflow-wrap:anywhere;font-size:12px;line-height:1.4}.item-meta{display:block;margin-top:4px;color:#999aa4;font-size:10px}.item.active .item-meta{color:#c3bddc}.empty-list{padding:30px 12px;color:var(--muted);text-align:center;font-size:12px}.toast{position:fixed;right:20px;bottom:20px;z-index:50;max-width:min(420px,calc(100vw - 32px));padding:11px 15px;border:1px solid #454650;border-radius:11px;background:#24252c;color:white;box-shadow:0 8px 30px #0008;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}input[type=file]{display:none}
     @media(max-width:900px){.workspace{grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:14px}.thumb{width:78px;height:50px}.track-info{padding:14px}.control{width:36px;height:36px}.control.play{width:42px;height:42px}}
@@ -34,7 +35,6 @@
           <div class="progress" aria-hidden="true"><span id="progress"></span></div>
           <div class="track-info"><div class="track-copy"><h2 id="title">No video selected</h2><p id="subtitle">Your playlist is empty</p></div><div class="controls"><button class="control" id="previous" type="button" title="Previous video" aria-label="Previous video">⏮</button><button class="control play" id="toggle" type="button" title="Play" aria-label="Play">▶</button><button class="control" id="next" type="button" title="Next video" aria-label="Next video">⏭</button></div></div>
         </div>
-        <div class="player-actions"><button class="button primary" id="chooseFolder" type="button">Choose video folder</button><button class="button" id="chooseFiles" type="button">Add video files</button></div>
         <p class="hint">Use the video controls for volume, captions, and fullscreen. The playlist can be searched and shuffled.</p>
       </section>
       <aside class="playlist" aria-label="Video playlist">
@@ -45,6 +45,7 @@
   </main>
   <input id="folderPicker" type="file" accept="video/*,.mp4,.m4v,.webm,.ogv,.ogg,.mov,.avi,.mkv,.3gp" webkitdirectory multiple>
   <input id="filePicker" type="file" accept="video/*,.mp4,.m4v,.webm,.ogv,.ogg,.mov,.avi,.mkv,.3gp" multiple>
+  <dialog class="source-dialog" id="sourceDialog" aria-labelledby="sourceTitle" aria-describedby="sourceDescription"><h2 id="sourceTitle">Open videos</h2><p id="sourceDescription">Choose a folder or select individual video files.</p><div class="source-options"><button class="source-option primary" id="dialogChooseFolder" type="button">Choose video folder</button><button class="source-option" id="dialogChooseFiles" type="button">Select video files</button></div><button class="source-cancel" id="dialogCancel" type="button">Cancel</button></dialog>
   <div class="toast" id="toast" role="status"></div>
   <script>
     (() => {
@@ -53,6 +54,7 @@
       const list = document.querySelector('#list');
       const folderPicker = document.querySelector('#folderPicker');
       const filePicker = document.querySelector('#filePicker');
+      const sourceDialog = document.querySelector('#sourceDialog');
       const search = document.querySelector('#search');
       const title = document.querySelector('#title');
       const subtitle = document.querySelector('#subtitle');
@@ -66,6 +68,8 @@
       let currentIndex = -1;
       let toastTimer;
       const durations = new Map();
+      const thumbnails = new Map();
+      const thumbnailJobs = new Map();
       const extension = /\.(mp4|m4v|webm|ogv|ogg|mov|avi|mkv|3gp)$/i;
 
       const formatTime = seconds => {
@@ -113,6 +117,7 @@
           const item = document.createElement('button');
           item.type = 'button';
           item.className = `item${index === currentIndex ? ' active' : ''}`;
+          item.dataset.index = String(index);
           item.setAttribute('aria-label', `Play ${file.name}`);
           if (index === currentIndex) item.setAttribute('aria-current', 'true');
           const thumb = document.createElement('span');
@@ -135,32 +140,73 @@
         });
       }
       function makeThumbnail(file, container) {
+        if (thumbnails.has(file)) {
+          showThumbnail(container, thumbnails.get(file));
+          return;
+        }
+        if (thumbnailJobs.has(file)) return;
         const url = URL.createObjectURL(file);
-        objectUrls.push(url);
         const probe = document.createElement('video');
         probe.muted = true;
-        probe.preload = 'metadata';
+        probe.preload = 'auto';
         probe.src = url;
-        probe.addEventListener('loadeddata', () => {
-          if (!probe.videoWidth || !probe.videoHeight) return;
-          const canvas = document.createElement('canvas');
-          const width = 184;
-          const height = 116;
-          canvas.width = width;
-          canvas.height = height;
-          const context = canvas.getContext('2d');
-          const scale = Math.max(width / probe.videoWidth, height / probe.videoHeight);
-          const cropWidth = width / scale;
-          const cropHeight = height / scale;
-          context.drawImage(probe, (probe.videoWidth - cropWidth) / 2, (probe.videoHeight - cropHeight) / 2, cropWidth, cropHeight, 0, 0, width, height);
-          if (container.isConnected) {
-            container.textContent = '';
-            container.append(canvas);
-          }
-          probe.removeAttribute('src');
-          probe.load();
-        }, {once: true});
-        probe.addEventListener('error', () => { probe.removeAttribute('src'); probe.load(); }, {once: true});
+        const job = new Promise(resolve => {
+          let complete = false;
+          const cleanup = () => {
+            probe.removeAttribute('src');
+            probe.load();
+            URL.revokeObjectURL(url);
+          };
+          const finish = () => {
+            if (complete) return;
+            complete = true;
+            let thumbnail = '';
+            try {
+              if (probe.videoWidth && probe.videoHeight) {
+                const canvas = document.createElement('canvas');
+                canvas.width = 184;
+                canvas.height = 116;
+                const context = canvas.getContext('2d');
+                const scale = Math.max(canvas.width / probe.videoWidth, canvas.height / probe.videoHeight);
+                const cropWidth = canvas.width / scale;
+                const cropHeight = canvas.height / scale;
+                context.drawImage(probe, (probe.videoWidth - cropWidth) / 2, (probe.videoHeight - cropHeight) / 2, cropWidth, cropHeight, 0, 0, canvas.width, canvas.height);
+                thumbnail = canvas.toDataURL('image/jpeg', 0.78);
+                thumbnails.set(file, thumbnail);
+              }
+            } catch (error) {
+              console.warn('Could not generate video thumbnail:', file.name, error);
+            }
+            cleanup();
+            resolve(thumbnail);
+          };
+          probe.addEventListener('loadedmetadata', () => {
+            if (Number.isFinite(probe.duration) && probe.duration > 1) {
+              try { probe.currentTime = Math.min(1, probe.duration / 2); } catch { /* Use the first decoded frame. */ }
+            }
+          }, {once: true});
+          probe.addEventListener('seeked', finish, {once: true});
+          probe.addEventListener('loadeddata', finish, {once: true});
+          probe.addEventListener('error', () => { if (!complete) { complete = true; cleanup(); resolve(''); } }, {once: true});
+        });
+        thumbnailJobs.set(file, job);
+        job.then(thumbnail => {
+          thumbnailJobs.delete(file);
+          if (!thumbnail) return;
+          const index = files.indexOf(file);
+          const currentContainer = list.querySelector(`.item[data-index="${index}"] .thumb`);
+          if (currentContainer) showThumbnail(currentContainer, thumbnail);
+        });
+      }
+      function showThumbnail(container, thumbnail) {
+        if (!container || !thumbnail) return;
+        const badge = container.querySelector('.duration');
+        const image = document.createElement('img');
+        image.alt = '';
+        image.src = thumbnail;
+        image.loading = 'lazy';
+        container.replaceChildren(image);
+        if (badge) container.append(badge);
       }
       function readDuration(file, thumb, meta) {
         if (durations.has(file)) {
@@ -231,7 +277,7 @@
         renderList();
         if (!files.length) showToast('No supported video files were found.');
       }
-      document.querySelector('#chooseFolder').addEventListener('click', async () => {
+      async function chooseVideoFolder() {
         if ('showDirectoryPicker' in window) {
           try {
             const root = await window.showDirectoryPicker({mode: 'read'});
@@ -253,8 +299,22 @@
         } else {
           folderPicker.click();
         }
+      }
+      document.querySelector('#dialogChooseFolder').addEventListener('click', () => {
+        sourceDialog.close();
+        chooseVideoFolder();
       });
-      document.querySelector('#chooseFiles').addEventListener('click', () => filePicker.click());
+      document.querySelector('#dialogChooseFiles').addEventListener('click', () => {
+        sourceDialog.close();
+        filePicker.click();
+      });
+      document.querySelector('#dialogCancel').addEventListener('click', () => sourceDialog.close());
+      sourceDialog.addEventListener('click', event => {
+        if (event.target === sourceDialog) sourceDialog.close();
+      });
+      document.querySelector('.screen').addEventListener('click', event => {
+        if (!files.length && event.target !== video) sourceDialog.showModal();
+      });
       folderPicker.addEventListener('change', () => {
         const selected = [...folderPicker.files];
         loadFiles(selected, selected[0]?.webkitRelativePath?.split('/')[0] || 'Selected folder');
@@ -286,7 +346,7 @@
         if (files.length) play((currentIndex + 1) % files.length, true);
       });
       playToggle.addEventListener('click', () => {
-        if (!files.length) { document.querySelector('#chooseFolder').click(); return; }
+        if (!files.length) { sourceDialog.showModal(); return; }
         if (currentIndex < 0) { play(0, true); return; }
         if (video.paused) video.play().catch(() => showToast('Playback could not start.'));
         else video.pause();
