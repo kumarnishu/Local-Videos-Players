@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<!-- saved from url=(0085)file:///C:/Users/nishu/Desktop/Local%20Video%20Player%20-%20optimized%20metadata.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111318"><title>Grid Player</title>
+<style>
+:root{color-scheme:dark;--bg:#111318;--panel:#1b1e25;--line:#30343e;--muted:#9ca3b2;--accent:#9b8cff}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#292447 0,transparent 50%),var(--bg);color:#f6f5fb;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}.shell{width:min(1180px,100% - 40px);margin:auto;padding:36px 0 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:27px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:42px;height:42px;border:1px solid #4e4774;background:#26233b;border-radius:13px;color:#b8adff;font-size:18px}.brand h1{font-size:20px;margin:0;letter-spacing:-.5px}.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}.privacy{color:#c6c2d5;border:1px solid var(--line);background:#171920;border-radius:99px;padding:8px 12px;font-size:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px}.main,.playlist{background:#17191f;border:1px solid #2a2d36;border-radius:18px;overflow:hidden}.screen{aspect-ratio:16/9;background:#090a0d;display:grid;place-items:center;position:relative}.screen video{display:none;width:100%;height:100%;object-fit:contain;background:#08090b}.empty{text-align:center;padding:28px}.empty-icon{margin:0 auto 15px;width:60px;height:60px;display:grid;place-items:center;border:1px solid #39364a;border-radius:18px;background:#211f2c;color:#b7abff;font-size:24px}.empty h2{font-size:20px;margin:0 0 8px}.empty p{color:var(--muted);font-size:13px;margin:0 auto 20px;max-width:380px}.primary,.secondary{border:0;border-radius:10px;padding:11px 16px;font:600 13px system-ui;cursor:pointer}.primary{background:#a79aff;color:#171425}.primary:hover{background:#b8adff}.secondary{color:#e2def9;background:#2a2935;border:1px solid #424052}.secondary:hover{background:#353344}.track-info{padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}.track-copy{min-width:0}.track-copy h2{font-size:16px;margin:0 0 3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.track-copy p{font-size:12px;color:var(--muted);margin:0}.controls{display:flex;align-items:center;gap:8px}.icon-button{width:39px;height:39px;border:1px solid #353843;border-radius:11px;background:#20232a;color:#f4f1ff;cursor:pointer;font-size:16px}.icon-button:hover{background:#302e3e}.play{width:44px;height:44px;background:#a79aff;color:#171425;border:0;font-size:17px}.progress{height:3px;background:#2a2d36}.progress span{display:block;height:100%;width:0;background:#a79aff;transition:width .2s}.playlist{display:flex;flex-direction:column;min-height:260px}.list-head{padding:17px 16px 12px;border-bottom:1px solid #292c35}.list-title{display:flex;justify-content:space-between;align-items:center}.list-title h2{font-size:14px;margin:0}.count{color:#c4baff;background:#29263a;border-radius:99px;font-size:11px;padding:3px 8px}.list-head p{margin:5px 0 12px;color:var(--muted);font-size:12px}.list-actions{display:flex;gap:8px}.list-actions button{flex:1;padding:8px 10px;font-size:12px}.search-wrap{position:relative;margin-top:12px}.search-input{width:100%;height:38px;padding:0 12px 0 36px;border:1px solid #383b46;border-radius:10px;background:#20232a;color:#f4f1ff;font:13px system-ui;outline:none}.search-input:focus{border-color:#8f82dc;box-shadow:0 0 0 2px #8f82dc22}.search-input::placeholder{color:#858a98}.search-icon{position:absolute;left:12px;top:10px;color:#9298a7;font-size:14px;pointer-events:none}.list{overflow:auto;padding:7px;max-height:440px;position:relative}.item{min-height:76px;margin-bottom:4px;overflow:hidden}.item-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:10px;border:1px solid transparent;border-radius:11px;color:#e8e7ee;background:transparent;cursor:pointer}.item:hover{background:#22242b}.item.active{background:#28253a;border-color:#464064}.thumb{flex:none;width:76px;height:48px;display:grid;place-items:center;overflow:hidden;border-radius:7px;background:#252830;border:1px solid #383b46;color:#a9aebc;font-size:11px;position:relative}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.thumb-fallback{font-size:11px}.item.active .thumb{border-color:#8f82dc;box-shadow:0 0 0 1px #8f82dc}.item-copy{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}.item-name{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.item-meta{font-size:10px;line-height:1.35;color:#9298a7;white-space:normal;overflow-wrap:anywhere}.item.active .item-meta{color:#b8b0dc}.now{font-size:10px;color:#c0b6ff}.delete-video{flex:none;border:1px solid #633b43;border-radius:8px;background:#302027;color:#ffb8c0;padding:7px 9px;font:600 11px system-ui;cursor:pointer}.delete-video:hover{background:#512832;border-color:#a94d5b}.item:focus-visible{outline:2px solid #a79aff;outline-offset:2px}.empty-list{padding:25px 15px;text-align:center;color:var(--muted);font-size:12px}.hint{margin:15px 2px 0;color:#858a98;font-size:12px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,16px);opacity:0;padding:10px 14px;border:1px solid #393b47;border-radius:10px;background:#22242b;color:white;font-size:12px;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}input[type=file]{display:none}
+@media(max-width:800px){.shell{width:min(100% - 28px,680px);padding-top:22px}.layout{grid-template-columns:1fr}.playlist{min-height:0}.list{max-height:280px}.top{align-items:flex-start}.privacy{font-size:11px}}@media(max-width:480px){.shell{width:calc(100% - 20px)}.brand h1{font-size:18px}.privacy{max-width:120px;text-align:center}.track-info{align-items:flex-start;flex-direction:column}.controls{align-self:flex-end;margin-top:-6px}}
+ .view-toggle{display:none!important}.shell{width:100%;max-width:none;margin:0;padding:0 40px 48px}.top{position:sticky;top:0;z-index:10;height:64px;margin:0 -40px 20px;padding:0 40px;background:#0f0f0f;border-bottom:1px solid #252525}.brand{min-width:220px}.logo{border:0;background:#ff0033;color:#fff;border-radius:10px}.brand h1{font-size:20px;letter-spacing:-.4px}.brand p{display:none}.privacy{border:0;background:transparent;color:#aaa}.layout{grid-template-columns:minmax(0,1fr);gap:0}.main{display:none;max-width:1280px;width:100%;margin:0 auto 28px;border-color:#292929;background:#0f0f0f}.main.is-visible{display:block}.screen{border-radius:14px;overflow:hidden}.track-info{padding:14px 0}.track-copy h2{font-size:20px}.playlist{min-height:0;overflow:visible;border:0;border-radius:0;background:transparent}.list-head{position:sticky;top:64px;z-index:5;display:grid;grid-template-columns:minmax(180px,1fr) auto;grid-template-areas:"title actions" "folder actions" "search search";gap:4px 18px;padding:12px 0;border:0;background:#0f0f0f}.list-title{grid-area:title;justify-content:flex-start;gap:12px}.list-title h2{font-size:20px;letter-spacing:-.4px}.count{font-size:12px}.list-head>p{grid-area:folder;margin:0;font-size:12px}.list-actions{grid-area:actions;align-self:center;justify-self:end;min-width:260px}.list-actions button{flex:initial}.search-wrap{grid-area:search;max-width:560px;margin-top:8px}.search-input{height:42px;border-radius:22px;background:#191919;border-color:#303030;padding-left:40px;font-size:14px}.search-icon{left:16px;top:12px}.list{max-height:none;overflow:visible;padding:16px 0}.list.grid-view{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));align-content:start;gap:34px 18px;max-height:none;overflow:visible;padding:8px 0 24px}.list.grid-view .item{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"thumbnail thumbnail" "details details" "status action";min-width:0;min-height:0;height:auto;align-self:start;margin:0;align-items:start;gap:9px 6px;padding:0;border:0;border-radius:0;background:transparent}.list.grid-view .item:hover{background:transparent}.list.grid-view .item.active{background:transparent;border:0}.list.grid-view .thumb{grid-area:thumbnail;width:100%;height:auto;min-height:0;aspect-ratio:16/9;border:0;border-radius:12px;background:#222;box-shadow:none}.list.grid-view .item-copy{display:grid;grid-area:details;grid-template-columns:minmax(0,1fr);width:100%;gap:3px}.list.grid-view .now{grid-area:status}.list.grid-view .item-name{white-space:normal;display:-webkit-box;line-clamp:2;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-height:2.7em;font-size:14px;line-height:1.4;color:#f1f1f1}.list.grid-view .item-meta{display:block;font-size:12px;color:#aaa}.list.grid-view .delete-video{grid-area:action;justify-self:end;padding:5px 8px}.hint{max-width:1280px;margin:24px auto 0;color:#888}@media(max-width:700px){.shell{padding:0 16px 32px}.top{margin:0 -16px 12px;padding:0 16px}.brand{min-width:0}.privacy{font-size:10px;padding:6px}.list-head{grid-template-columns:1fr auto;grid-template-areas:"title actions" "folder folder" "search search";gap:8px}.list-actions{min-width:0}.list-actions button{padding:7px 9px}.list.grid-view{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:26px 12px}.list.grid-view .item-name{font-size:13px}}@media(max-width:430px){.brand h1{font-size:17px}.privacy{display:none}.list-head{grid-template-columns:1fr;grid-template-areas:"title" "folder" "actions" "search"}.list-actions{justify-self:stretch}.list-actions button{flex:1}.list.grid-view{grid-template-columns:1fr}}
+/* Consistent breathing room for the YouTube-style grid and its controls. */
+.list.grid-view{padding:12px 4px 28px;column-gap:18px;row-gap:26px}
+.list.grid-view .item,.list.grid-view .item.active{padding:10px;border:1px solid transparent;border-radius:14px;background:#151515;overflow:visible}
+.list.grid-view .item:hover{background:#1b1b1b;border-color:#2b2b2b}
+.list.grid-view .thumb{border-radius:10px}
+.list.grid-view .item-copy{padding:2px 3px 0}
+.list.grid-view .now,.list.grid-view .delete-video{margin:0 3px 3px}
+.list.grid-view .delete-video{padding:7px 10px}
+.list-head{padding:16px 4px}
+.list-actions button{padding:9px 14px}
+.main.is-visible .track-info{padding:18px 20px}
+.search-wrap{margin-bottom:4px}
+@media(max-width:700px){.list.grid-view{padding:10px 0 24px;gap:18px 10px}.list.grid-view .item,.list.grid-view .item.active{padding:8px;border-radius:12px}.list-head{padding:12px 0}.list-actions button{padding:8px 10px}.main.is-visible .track-info{padding:14px 8px}}
+/* Keep the app chrome and player in place; only the video grid scrolls. */
+html,body{height:100%;overflow:hidden}
+.shell{height:100dvh;min-height:0;display:grid;grid-template-rows:64px minmax(0,1fr);overflow:hidden}
+.top{margin:0 -40px;padding:0 40px}
+.layout{height:100%;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+.playlist{min-height:0;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+.layout>.playlist{grid-row:1/-1}
+.main.is-visible+.playlist{grid-row:2}
+.list-head{position:relative;top:auto}
+.list{min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable}
+.list.grid-view{height:100%;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;padding:12px 8px 28px}
+.main.is-visible{min-height:0;overflow:hidden}
+.main.is-visible .screen{max-height:min(48vh,640px)}
+@media(max-width:700px){.shell{grid-template-rows:64px minmax(0,1fr)}.top{margin:0 -16px;padding:0 16px}.layout,.playlist{min-height:0}.list.grid-view{padding:10px 4px 24px}.main.is-visible .screen{max-height:38vh}}
+/* A selected video becomes a full-window hero; scroll the document to reach the grid below. */
+html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto;scroll-behavior:smooth}
+.shell{height:auto;min-height:100vh;min-height:100dvh;display:block;overflow:visible}
+.top{position:relative;top:auto;margin-bottom:0}
+.layout{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;overflow:visible}
+.layout>.playlist,.main.is-visible+.playlist{grid-row:auto}
+.main.is-visible{display:block;width:100%;max-width:none;min-height:0;margin:0 -40px 30px;padding:0 40px;border:0;border-radius:0;overflow:visible}
+.main.is-visible .screen{height:calc(100vh - 64px);height:calc(100dvh - 64px);max-height:none;min-height:360px;aspect-ratio:auto;border-radius:0}
+.main.is-visible .screen video{width:100%;height:100%;object-fit:contain}
+.main.is-visible .track-info{max-width:1280px;margin:0 auto;padding:16px 0}
+.playlist{display:flex;height:auto;min-height:0;overflow:visible}
+.list-head{position:sticky;top:0}
+.list,.list.grid-view{height:auto;min-height:0;max-height:none;overflow:visible;scrollbar-gutter:auto}
+@media(max-width:700px){.shell{height:auto;min-height:100vh;min-height:100dvh;display:block;overflow:visible}.top{margin:0 -16px}.layout{height:auto;overflow:visible}.main.is-visible{margin:0 -16px 20px;padding:0 16px}.main.is-visible .screen{height:calc(100vh - 56px);height:calc(100dvh - 56px);min-height:280px}.main.is-visible .track-info{padding:14px 0}.playlist{height:auto;overflow:visible}.list-head{position:sticky;top:0}.list,.list.grid-view{height:auto;overflow:visible}}
+/* Fixed playback layer; the scrolling playlist rises above it. */
+.shell{padding-top:64px;padding-bottom:48px}
+.top{position:fixed;inset:0 0 auto;z-index:30;height:64px;margin:0;padding:0 40px;background:rgba(15,15,15,.88);backdrop-filter:blur(14px)}
+.layout.has-player{padding-top:calc(100vh - 64px);padding-top:calc(100dvh - 64px)}
+.main.is-visible{position:fixed;inset:0;z-index:10;display:grid;grid-template-rows:minmax(0,1fr) 3px auto;width:100%;height:100vh;height:100dvh;max-width:none;margin:0;padding:0;border:0;border-radius:0;background:#000;overflow:hidden}
+.main.is-visible .screen{width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto;border-radius:0}
+.main.is-visible .track-info{width:100%;max-width:none;margin:0;padding:12px 40px 16px;background:#0b0b0bee}
+.playlist{position:relative;z-index:20;display:flex;height:auto;min-height:0;overflow:visible;background:#0f0f0f}
+.list-head{position:sticky;top:64px;z-index:25;background:#0f0f0f}
+.list,.list.grid-view{height:auto;min-height:0;max-height:none;overflow:visible;scrollbar-gutter:auto}
+@media(max-width:700px){.shell{padding:56px 16px 32px}.top{height:56px;padding:0 16px}.layout.has-player{padding-top:calc(100vh - 56px);padding-top:calc(100dvh - 56px)}.main.is-visible .track-info{padding:10px 16px 12px}.list-head{top:56px}}
+/* Inset the video and its details from the viewport edges for comfortable viewing. */
+.main.is-visible .screen{padding:24px 32px 0}
+.main.is-visible .screen video{border-radius:14px}
+.main.is-visible .track-info{padding:16px 48px 22px}
+.main.is-visible .track-copy{padding:0 2px}
+@media(max-width:700px){.main.is-visible .screen{padding:12px 12px 0}.main.is-visible .screen video{border-radius:10px}.main.is-visible .track-info{padding:12px 20px 18px}}
+/* Reserve space for native playback controls so they remain inside short windows. */
+.main.is-visible .screen{display:flex;align-items:center;justify-content:center;min-height:0;padding:16px 32px 36px}
+.main.is-visible .screen video{display:block;flex:none;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+.main.is-visible .track-info{position:relative;z-index:1;min-height:76px;flex:none;gap:16px;padding:12px 40px 18px}
+@media(max-height:620px){.main.is-visible .screen{padding:8px 24px 30px}.main.is-visible .track-info{min-height:62px;padding:6px 24px 10px}.main.is-visible .track-copy p{display:none}.main.is-visible .icon-button{width:34px;height:34px}.main.is-visible .play{width:38px;height:38px}}
+@media(max-width:700px){.main.is-visible .screen{padding:10px 12px 32px}.main.is-visible .track-info{min-height:68px;padding:8px 20px 12px}}
+/* Keep the custom previous/play/next controls inside the player on narrow screens. */
+.main.is-visible .track-info{box-sizing:border-box;display:flex;flex-direction:row;align-items:center;justify-content:space-between;min-width:0;gap:12px;padding-inline:clamp(12px,4vw,40px)}
+.main.is-visible .track-copy{flex:1;min-width:0}
+.main.is-visible .controls{flex:none;align-self:center;gap:clamp(4px,1vw,8px);margin:0}
+.main.is-visible .icon-button{flex:none}
+@media(max-width:480px){.main.is-visible .track-info{gap:8px;padding-inline:12px}.main.is-visible .controls{gap:4px}.main.is-visible .icon-button{width:34px;height:34px}.main.is-visible .play{width:38px;height:38px}.main.is-visible .track-copy h2{font-size:14px}}
+/* Use a constrained two-column layout so the title cannot push controls off-screen. */
+.main.is-visible .track-info{display:grid;grid-template-columns:minmax(0,1fr) max-content;width:100%;min-width:0;overflow:hidden}
+.main.is-visible .track-copy{width:100%;max-width:100%;min-width:0}
+.main.is-visible .track-copy h2{max-width:100%;text-overflow:ellipsis}
+.main.is-visible .controls{grid-column:2;grid-row:1;justify-self:end;min-width:max-content}
+@media(max-width:480px){.main.is-visible .track-info{grid-template-columns:minmax(0,1fr) max-content}}
+/* Full-bleed video grid. */
+.playlist{width:calc(100% + 80px);margin-left:-40px;margin-right:-40px;padding:0 40px}
+.list-title{width:100%;justify-content:flex-start}
+.playlist{background:rgba(15,15,15,.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.list-head{background:rgba(15,15,15,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+@media(max-width:700px){.playlist{width:calc(100% + 32px);margin-left:-16px;margin-right:-16px;padding:0 16px}}
+:root{--topbar-height:64px}
+.top{position:fixed;top:0;z-index:30}
+.list-head{position:sticky;top:var(--topbar-height);z-index:25;align-self:stretch}
+@media(max-width:700px){:root{--topbar-height:56px}.list-head{top:var(--topbar-height)}}
+</style>
+</head>
+<body><main class="shell"><header class="top"><div class="brand"><div class="logo" aria-hidden="true">▶</div><div><h1>Grid Player</h1><p>Your videos, in one place</p></div></div><span class="privacy">Private · stays on this device</span></header>
+<div class="layout"><section class="main" aria-label="Video player"><div class="screen"><video id="video" controls="" playsinline="" preload="metadata" style="display: block;" src="blob:null/e8c93189-9cf2-431e-b41b-2776cbb9c396"></video><div id="empty" class="empty" style="display: none;"><div class="empty-icon">▶</div><h2>Select a video to play</h2><p>Your playlist is ready. Choose any video from the list to start playback.</p><button class="primary" id="choose" style="display: none;">Choose video folder</button></div></div><div class="progress"><span id="progress" style="width: 2.35622%;"></span></div><div class="track-info"><div class="track-copy"><h2 id="title">#Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4</h2><p id="subtitle">Video 1 of 44</p></div><div class="controls"><button class="icon-button" id="previous" title="Previous video" aria-label="Previous video">⏮</button><button class="icon-button play" id="toggle" title="Pause" aria-label="Pause">❚❚</button><button class="icon-button" id="next" title="Next video" aria-label="Next video">⏭</button></div></div></section>
+<aside class="playlist" aria-label="Playlist"><div class="list-head"><div class="list-title"><h2>Up next</h2><span class="count" id="count">44 videos</span></div><p id="folderName">Videos</p><div class="list-actions"><button id="change" class="secondary">Choose folder</button><button id="shuffle" class="secondary" title="Shuffle playlist">⇄ Shuffle</button></div><div class="search-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" class="search-input" type="search" placeholder="Search videos…" autocomplete="off" aria-label="Search playlist"></div></div><div class="list" id="list"><div class="item active" role="button" tabindex="0" aria-label="Play #Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/2702890b-d63e-445e-a1c9-f5e8f8208847"></span><span class="item-copy"><span class="item-name">#Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4</span><span class="item-meta">1.5 GB · Modified 12/7/2026, 10:48:06 AM · Duration: 56:43</span></span><span class="now">PLAYING</span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/4237eac5-959f-4e2c-8a83-504a24446f35"></span><span class="item-copy"><span class="item-name">#Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm</span><span class="item-meta">589.3 MB · Modified 12/7/2026, 10:40:35 AM · Duration: 3:07</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/89570d0d-9c9d-49f2-b2a7-2d750a936704"></span><span class="item-copy"><span class="item-name">#Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4</span><span class="item-meta">91.9 MB · Modified 12/7/2026, 9:59:00 AM · Duration: 2:59</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/7bc8e2b1-4b0e-48f3-802a-d754fe915cfb"></span><span class="item-copy"><span class="item-name">#Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm</span><span class="item-meta">515.4 MB · Modified 12/7/2026, 11:10:36 AM · Duration: 3:04</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/844053ee-d25c-4261-a37e-7382c3c59ba5"></span><span class="item-copy"><span class="item-name">#VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4</span><span class="item-meta">142.9 MB · Modified 12/7/2026, 10:56:50 AM · Duration: 4:56</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5abfe35e-87a6-47b0-ab7f-fbf8bbf97964"></span><span class="item-copy"><span class="item-name">#Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm</span><span class="item-meta">639.5 MB · Modified 12/7/2026, 10:53:15 AM · Duration: 3:22</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/2a7b350c-7e16-466a-a448-aa81a4eb446f"></span><span class="item-copy"><span class="item-name">#Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm</span><span class="item-meta">637.3 MB · Modified 12/7/2026, 10:09:27 AM · Duration: 3:31</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/701fe0d8-74b0-451c-9792-5d7154f0fa2a"></span><span class="item-copy"><span class="item-name">#VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4</span><span class="item-meta">383.5 MB · Modified 12/7/2026, 10:11:09 AM · Duration: 3:55</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/24e6a9a8-b2b7-4b6e-a4e2-8fe0f9231455"></span><span class="item-copy"><span class="item-name">#Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm</span><span class="item-meta">719.6 MB · Modified 12/7/2026, 10:08:08 AM · Duration: 3:47</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/090ee5c9-bdab-4417-914c-43ff79e74abf"></span><span class="item-copy"><span class="item-name">#Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm</span><span class="item-meta">728.5 MB · Modified 12/7/2026, 11:07:34 AM · Duration: 3:50</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/fa3ce94e-43c7-493a-ac1f-ec087e1a0bb7"></span><span class="item-copy"><span class="item-name">#Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4</span><span class="item-meta">319.3 MB · Modified 12/7/2026, 11:13:18 AM · Duration: 4:05</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/95fc257b-09db-4839-bc4c-ac0b6860d704"></span><span class="item-copy"><span class="item-name">#video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm</span><span class="item-meta">831.5 MB · Modified 12/5/2026, 6:27:31 PM · Duration: 4:24</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4"><span class="thumb"><img alt="" src="blob:null/a6caeb01-c1b2-4340-a403-905a822fbe49"></span><span class="item-copy"><span class="item-name">#video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4</span><span class="item-meta">458.2 MB · Modified 12/7/2026, 8:32:05 AM · Duration: 2:33</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5f41db64-31a9-4d0e-a9ec-e16fb4ed338e"></span><span class="item-copy"><span class="item-name">#Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm</span><span class="item-meta">706.2 MB · Modified 12/7/2026, 11:04:32 AM · Duration: 3:42</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/de1a9bf9-d11b-4523-9b97-6227d82a4fe8"></span><span class="item-copy"><span class="item-name">#Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4</span><span class="item-meta">97.8 MB · Modified 12/7/2026, 10:36:27 AM · Duration: 3:24</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/e2499ca5-8a20-4f06-b5d9-0ca4d96def1c"></span><span class="item-copy"><span class="item-name">#Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4</span><span class="item-meta">140.5 MB · Modified 12/7/2026, 11:01:06 AM · Duration: 4:06</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/1ae03638-55b7-4eee-b55d-ca6ee4c9d8e3"></span><span class="item-copy"><span class="item-name">#Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm</span><span class="item-meta">573.5 MB · Modified 12/7/2026, 10:25:09 AM · Duration: 3:08</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5b22dc97-f836-490d-937e-2c965d15c5d4"></span><span class="item-copy"><span class="item-name">#Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm</span><span class="item-meta">635.4 MB · Modified 12/7/2026, 9:59:32 AM · Duration: 3:22</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/aff69ef7-9698-49f2-b1f5-6185d2abf68f"></span><span class="item-copy"><span class="item-name">#Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4</span><span class="item-meta">344.0 MB · Modified 12/7/2026, 10:31:10 AM · Duration: 5:34</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/43028a4d-73df-41d8-b59b-8d736a2c678b"></span><span class="item-copy"><span class="item-name">#Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4</span><span class="item-meta">230.5 MB · Modified 12/7/2026, 10:03:01 AM · Duration: 3:38</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/49b8b994-3808-408c-8922-14f14c52c211"></span><span class="item-copy"><span class="item-name">#video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4</span><span class="item-meta">350.6 MB · Modified 12/7/2026, 9:58:00 AM · Duration: 3:12</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/ebb9f845-4c08-45fe-86a9-b70fbb5426e9"></span><span class="item-copy"><span class="item-name">#Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm</span><span class="item-meta">521.1 MB · Modified 12/7/2026, 10:35:23 AM · Duration: 3:20</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/6fa27253-d852-49ca-82ed-d961dea557b0"></span><span class="item-copy"><span class="item-name">#Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4</span><span class="item-meta">289.1 MB · Modified 12/7/2026, 11:12:23 AM · Duration: 3:17</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/33283438-a3c9-4c87-95ca-98a6ec55a3e3"></span><span class="item-copy"><span class="item-name">#Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4</span><span class="item-meta">312.8 MB · Modified 12/7/2026, 10:28:50 AM · Duration: 3:44</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/8d50bbb4-cba5-4fb9-8121-e06f45224bca"></span><span class="item-copy"><span class="item-name">#Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4</span><span class="item-meta">95.5 MB · Modified 12/5/2026, 6:06:57 PM · Duration: 3:34</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/6f08ef64-4b62-49f9-88f9-c8475afe7500"></span><span class="item-copy"><span class="item-name">#Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm</span><span class="item-meta">609.4 MB · Modified 12/7/2026, 10:54:56 AM · Duration: 3:15</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/6df5af65-d490-411a-8149-6906b1d3ed78"></span><span class="item-copy"><span class="item-name">#VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4</span><span class="item-meta">147.0 MB · Modified 12/7/2026, 10:21:35 AM · Duration: 2:37</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/f791c667-0062-4d5f-ac8f-d4c84da1db2d"></span><span class="item-copy"><span class="item-name">#Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4</span><span class="item-meta">349.7 MB · Modified 12/7/2026, 10:02:54 AM · Duration: 3:38</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/01a2e3ba-3585-4bd9-b9d6-faea0af44c0c"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm</span><span class="item-meta">1.1 GB · Modified 12/7/2026, 10:18:58 AM · Duration: 6:06</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/6417f1f3-3c69-47f7-8a17-ede8691e0f12"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm</span><span class="item-meta">912.2 MB · Modified 12/7/2026, 10:20:21 AM · Duration: 4:48</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/c74aaed2-b6e3-4cbd-90ce-3c26b15dfcbd"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4</span><span class="item-meta">114.9 MB · Modified 12/7/2026, 10:20:33 AM · Duration: 3:26</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play 4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5609b4b9-dee1-41ac-bd2d-ed5650914f4d"></span><span class="item-copy"><span class="item-name">4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm</span><span class="item-meta">601.3 MB · Modified 12/7/2026, 11:00:04 AM · Duration: 3:19</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete 4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/888e1c41-428b-4a05-bbed-ae9390ed2e94"></span><span class="item-copy"><span class="item-name">Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4</span><span class="item-meta">387.0 MB · Modified 12/7/2026, 8:44:18 AM · Duration: 4:47</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/68769adf-16dd-49f6-9b74-824084b72f7c"></span><span class="item-copy"><span class="item-name">Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm</span><span class="item-meta">596.5 MB · Modified 12/7/2026, 8:42:41 AM · Duration: 3:17</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/2d86ef43-fd50-468c-9b13-88a36be78b73"></span><span class="item-copy"><span class="item-name">Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4</span><span class="item-meta">96.2 MB · Modified 12/7/2026, 11:13:13 AM · Duration: 3:05</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4"><span class="thumb"><img alt="" src="blob:null/ca760a50-1d6e-4320-808c-3e8ac2a0408f"></span><span class="item-copy"><span class="item-name">genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4</span><span class="item-meta">28.9 MB · Modified 12/7/2026, 10:25:35 AM · Duration: 21:18</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/68b94afb-43f2-4aba-af52-8b1ef6c61bfe"></span><span class="item-copy"><span class="item-name">Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4</span><span class="item-meta">275.0 MB · Modified 12/7/2026, 10:01:14 AM · Duration: 3:28</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/6490038a-0fec-4457-b2ed-a9caa8ad64e4"></span><span class="item-copy"><span class="item-name">Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4</span><span class="item-meta">665.6 MB · Modified 12/7/2026, 10:27:06 AM · Duration: 30:45</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/33b22add-117a-4d7f-90a4-408cc422693c"></span><span class="item-copy"><span class="item-name">Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm</span><span class="item-meta">461.1 MB · Modified 12/7/2026, 8:42:06 AM · Duration: 2:46</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/e7fa7fd5-60c3-4097-90fb-bb19978367fa"></span><span class="item-copy"><span class="item-name">NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4</span><span class="item-meta">263.3 MB · Modified 12/7/2026, 8:38:08 AM · Duration: 3:11</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/84923afe-9e02-4e22-8243-c8b797bdb663"></span><span class="item-copy"><span class="item-name">Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4</span><span class="item-meta">295.7 MB · Modified 12/7/2026, 11:09:33 AM · Duration: 3:39</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/568cf98c-7a8b-4ed5-9150-133575fdf258"></span><span class="item-copy"><span class="item-name">Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm</span><span class="item-meta">515.3 MB · Modified 12/7/2026, 8:35:47 AM · Duration: 2:52</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/9335ee27-c8db-4b2b-b8be-e696e6d2781a"></span><span class="item-copy"><span class="item-name">Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm</span><span class="item-meta">476.4 MB · Modified 12/7/2026, 8:37:09 AM · Duration: 2:46</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/180a99cf-12c8-4310-bc72-e013bbcf075a"></span><span class="item-copy"><span class="item-name">VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4</span><span class="item-meta">91.8 MB · Modified 12/7/2026, 10:55:36 AM · Duration: 4:07</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/2702890b-d63e-445e-a1c9-f5e8f8208847"></span><span class="item-copy"><span class="item-name">#Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4</span><span class="item-meta">1.5 GB · Modified 12/7/2026, 10:48:06 AM · Duration: 56:43</span></span><span class="now">PLAYING</span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Pawan_Singh_-_भोजपुरी_सुपरहिट_गाना_-_चुमवा_लेजा_गाल_में_-_Chumwa_Leja_Gaal_Me_-_Bhojpuri_Video_Song(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/4237eac5-959f-4e2c-8a83-504a24446f35"></span><span class="item-copy"><span class="item-name">#Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm</span><span class="item-meta">589.3 MB · Modified 12/7/2026, 10:40:35 AM · Duration: 3:07</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Raushan_Rohi_-_कमरिया_प_काटा___#4kvideo_#रंगदारी___#Srishti_Bharti___#Shivani___Maghi_Rangdari_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/89570d0d-9c9d-49f2-b2a7-2d750a936704"></span><span class="item-copy"><span class="item-name">#Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4</span><span class="item-meta">91.9 MB · Modified 12/7/2026, 9:59:00 AM · Duration: 2:59</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Pawan_Singh___बानी_लइका___#Shilpi_Rाज___Bani_Laika___New_Bhojpuri_Song_2026(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/7bc8e2b1-4b0e-48f3-802a-d754fe915cfb"></span><span class="item-copy"><span class="item-name">#Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm</span><span class="item-meta">515.4 MB · Modified 12/7/2026, 11:10:36 AM · Duration: 3:04</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Pawan_Singh___सड़िया___Sadiya___#Shivani_Singh___Bhojpuri_Hit_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/844053ee-d25c-4261-a37e-7382c3c59ba5"></span><span class="item-copy"><span class="item-name">#VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4</span><span class="item-meta">142.9 MB · Modified 12/7/2026, 10:56:50 AM · Duration: 4:56</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO___#Rakesh_Mishra___Raja_Jawan_Hum_Laika___Feat#Akanksha_Dubey_राजा_जवान_हम_लइका__Bhojpuri(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5abfe35e-87a6-47b0-ab7f-fbf8bbf97964"></span><span class="item-copy"><span class="item-name">#Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm</span><span class="item-meta">639.5 MB · Modified 12/7/2026, 10:53:15 AM · Duration: 3:22</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Raushan_Rohi___चोली_के_चीज_गे_रानी___#Srishti_Bharti___Ft._#Ritu_Singh___New_#Maghi_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/2a7b350c-7e16-466a-a448-aa81a4eb446f"></span><span class="item-copy"><span class="item-name">#Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm</span><span class="item-meta">637.3 MB · Modified 12/7/2026, 10:09:27 AM · Duration: 3:31</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#Raushan_Rohi___रंगदारी_के_कमाई___#Srishti_Bharti___New_#Maghi_Rangdari_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/701fe0d8-74b0-451c-9792-5d7154f0fa2a"></span><span class="item-copy"><span class="item-name">#VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4</span><span class="item-meta">383.5 MB · Modified 12/7/2026, 10:11:09 AM · Duration: 3:55</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO___#टुनटुन_यादव___प्रशासन___#Tuntun_Yadav,_#Khushi_Kakkar___Prashasan___New_Bhojpuri_Song_2023(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/24e6a9a8-b2b7-4b6e-a4e2-8fe0f9231455"></span><span class="item-copy"><span class="item-name">#Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm</span><span class="item-meta">719.6 MB · Modified 12/7/2026, 10:08:08 AM · Duration: 3:47</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#नीलकमल_सिंह___धरS_कमर_राजा_जी___#Neelkamal_Singh___Shrishti_Uttrakhandi___Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/090ee5c9-bdab-4417-914c-43ff79e74abf"></span><span class="item-copy"><span class="item-name">#Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm</span><span class="item-meta">728.5 MB · Modified 12/7/2026, 11:07:34 AM · Duration: 3:50</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___#नीलकमल_सिंह___लफुअवा_नम्बर_मांगता___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/fa3ce94e-43c7-493a-ac1f-ec087e1a0bb7"></span><span class="item-copy"><span class="item-name">#Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4</span><span class="item-meta">319.3 MB · Modified 12/7/2026, 11:13:18 AM · Duration: 4:05</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___Case_Teri_Rani_Ladegi___Khesari_Lal_Yadav___Raushan_Rohi___Neelam_Giri___Bhojpuri_Song_2026(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/95fc257b-09db-4839-bc4c-ac0b6860d704"></span><span class="item-copy"><span class="item-name">#video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm</span><span class="item-meta">831.5 MB · Modified 12/5/2026, 6:27:31 PM · Duration: 4:24</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video___कमर_मे_परेशानी_बा___#Amit_Star_Gorakhpuri,_#Shilpi_Rाज___Kamar_Me_Pareshani___Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4"><span class="thumb"><img alt="" src="blob:null/a6caeb01-c1b2-4340-a403-905a822fbe49"></span><span class="item-copy"><span class="item-name">#video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4</span><span class="item-meta">458.2 MB · Modified 12/7/2026, 8:32:05 AM · Duration: 2:33</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video___कमर_मे_परेशानी_बा___Kamar_Me_Paresani_Ba___Viral_Dance___#sonpur_Mela___Gulab_Vikas_Theatre(2160p60 HDR).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5f41db64-31a9-4d0e-a9ec-e16fb4ed338e"></span><span class="item-copy"><span class="item-name">#Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm</span><span class="item-meta">706.2 MB · Modified 12/7/2026, 11:04:32 AM · Duration: 3:42</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___काहे_कमे_ऐज_पर_नाचे_स्टेज_पर___#Neelkamal_Singh___Kam_Age_Par___#Shilpi_Rाज___New_Song_2023(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/de1a9bf9-d11b-4523-9b97-6227d82a4fe8"></span><span class="item-copy"><span class="item-name">#Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4</span><span class="item-meta">97.8 MB · Modified 12/7/2026, 10:36:27 AM · Duration: 3:24</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___गुलाबी_नगर___#Raushan_Rohi___#Srishti_Bharti___Gulabi_Nagar___New_#Magahi_Song_2026(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/e2499ca5-8a20-4f06-b5d9-0ca4d96def1c"></span><span class="item-copy"><span class="item-name">#Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4</span><span class="item-meta">140.5 MB · Modified 12/7/2026, 11:01:06 AM · Duration: 4:06</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___जान_तोहार_मम्मी_कसम_२___#Neelkamal_Singh,_#Shilpi_Rाज___Bhojpuri_Song_2022(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/1ae03638-55b7-4eee-b55d-ca6ee4c9d8e3"></span><span class="item-copy"><span class="item-name">#Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm</span><span class="item-meta">573.5 MB · Modified 12/7/2026, 10:25:09 AM · Duration: 3:08</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___ठुमका_पर_झुमका___#Raushan_Rohi___#Srishti_Bharti___Thumka_Par_Jhumka___#Maghi_Superhit_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5b22dc97-f836-490d-937e-2c965d15c5d4"></span><span class="item-copy"><span class="item-name">#Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm</span><span class="item-meta">635.4 MB · Modified 12/7/2026, 9:59:32 AM · Duration: 3:22</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___पातर_करिहईया___#Kalpana_Patowary___Ft._#Astha_Singh___Patar_Karihaeya___Bhojpuri_New_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/aff69ef7-9698-49f2-b1f5-6185d2abf68f"></span><span class="item-copy"><span class="item-name">#Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4</span><span class="item-meta">344.0 MB · Modified 12/7/2026, 10:31:10 AM · Duration: 5:34</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___राजा_जाई_ना_बहरिया___#Rakesh_Mishra_का_#Blockbuster_Song___Raja_Jai_Na_Bahariya__#MusicWide(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/43028a4d-73df-41d8-b59b-8d736a2c678b"></span><span class="item-copy"><span class="item-name">#Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4</span><span class="item-meta">230.5 MB · Modified 12/7/2026, 10:03:01 AM · Duration: 3:38</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video___हिरोइन___#Neelkamal_Singh_New_Song___Heroine___#Bhojpuri_Gana(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/49b8b994-3808-408c-8922-14f14c52c211"></span><span class="item-copy"><span class="item-name">#video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4</span><span class="item-meta">350.6 MB · Modified 12/7/2026, 9:58:00 AM · Duration: 3:12</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #video_-_Tohar_Kamar_Ha_Ki_Matka___Ft._#Ankit_Jack___Shilpi_Rाज___तोहार_कमर_ह_की_मटका__Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/ebb9f845-4c08-45fe-86a9-b70fbb5426e9"></span><span class="item-copy"><span class="item-name">#Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm</span><span class="item-meta">521.1 MB · Modified 12/7/2026, 10:35:23 AM · Duration: 3:20</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_कमाल_बाड़ू_रनिया___#Ankush_Raja,_#Shilpi_Rाज___Gouri_S___Kamal_Badu_Raniya___#Bhojpuri_Song(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/6fa27253-d852-49ca-82ed-d961dea557b0"></span><span class="item-copy"><span class="item-name">#Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4</span><span class="item-meta">289.1 MB · Modified 12/7/2026, 11:12:23 AM · Duration: 3:17</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_काहे_रुसेलु___#Pawan_Singh_New_Song___#Shivani_Singh___Kahe_Ruselu___New_Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/33283438-a3c9-4c87-95ca-98a6ec55a3e3"></span><span class="item-copy"><span class="item-name">#Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4</span><span class="item-meta">312.8 MB · Modified 12/7/2026, 10:28:50 AM · Duration: 3:44</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_दरदिया_हल्के___#Rakesh_Mishra_का_एक_और_ब्लास्ट_गाना___Daradiya_Halke___New_Bhojpuri_Songs(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/8d50bbb4-cba5-4fb9-8121-e06f45224bca"></span><span class="item-copy"><span class="item-name">#Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4</span><span class="item-meta">95.5 MB · Modified 12/5/2026, 6:06:57 PM · Duration: 3:34</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_-_नान्हे_उमरिया___#Rakesh_Mishra_का_सबसे_हिट_गाना_वायरल___Nanhe_Umariya___New_Bhojpuri_Song(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/6f08ef64-4b62-49f9-88f9-c8475afe7500"></span><span class="item-copy"><span class="item-name">#Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm</span><span class="item-meta">609.4 MB · Modified 12/7/2026, 10:54:56 AM · Duration: 3:15</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video_#मगही___गोली_चोली_पर_चलतौ___#Rajeev_Yadav,_#Khushi_Kakkar___#Maghi_#Rangdari_New_Song_2026(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/6df5af65-d490-411a-8149-6906b1d3ed78"></span><span class="item-copy"><span class="item-name">#VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4</span><span class="item-meta">147.0 MB · Modified 12/7/2026, 10:21:35 AM · Duration: 2:37</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #VIDEO_जवानी_4_दिन_के___#Srishti_Bharti_-_F.t_Hema_Kashyap___Jawani_Char_Din_Ke___Bhojpuri_Song_2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/f791c667-0062-4d5f-ac8f-d4c84da1db2d"></span><span class="item-copy"><span class="item-name">#Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4</span><span class="item-meta">349.7 MB · Modified 12/7/2026, 10:02:54 AM · Duration: 3:38</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #Video-_किंग_V_S_क्वीन___#Tuntun_Yadav___#Goldi_Yadav।_King_V_S_Queen।_#Bhojpuri_Song_2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/01a2e3ba-3585-4bd9-b9d6-faea0af44c0c"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm</span><span class="item-meta">1.1 GB · Modified 12/7/2026, 10:18:58 AM · Duration: 6:06</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_-_कयामत_कयामत____Qayamat_Qayamat_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/6417f1f3-3c69-47f7-8a17-ede8691e0f12"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm</span><span class="item-meta">912.2 MB · Modified 12/7/2026, 10:20:21 AM · Duration: 4:48</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_-_दिलबर_दिलबर____Dilbar_Dilbar_#garhamela_-_Shobha_Samrat_Theatre_Dance_2024(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play #viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/c74aaed2-b6e3-4cbd-90ce-3c26b15dfcbd"></span><span class="item-copy"><span class="item-name">#viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4</span><span class="item-meta">114.9 MB · Modified 12/7/2026, 10:20:33 AM · Duration: 3:26</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete #viralgirlkajal_#dance_#kajal___Sonpur_mela_dance___jawaniya___sonpur__dance___shobha_samrat_theatre(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play 4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/5609b4b9-dee1-41ac-bd2d-ed5650914f4d"></span><span class="item-copy"><span class="item-name">4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm</span><span class="item-meta">601.3 MB · Modified 12/7/2026, 11:00:04 AM · Duration: 3:19</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete 4K_VIDEO____Ankush_Raja_New_song___कमर_धके___Karishma_Kakkar___Feat___Anisha__Pandey___New_Song_2025(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/888e1c41-428b-4a05-bbed-ae9390ed2e94"></span><span class="item-copy"><span class="item-name">Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4</span><span class="item-meta">387.0 MB · Modified 12/7/2026, 8:44:18 AM · Duration: 4:47</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Aaj_Ki_Raat_-_Full_Song___Stree_2__Tamannaah_Bhatia,_Rajkummar_Rao,_Sachin-Jigar,_Madhubanti,Divya_K(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/68769adf-16dd-49f6-9b74-824084b72f7c"></span><span class="item-copy"><span class="item-name">Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm</span><span class="item-meta">596.5 MB · Modified 12/7/2026, 8:42:41 AM · Duration: 3:17</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Bom_Diggy_Diggy_8K_Video___Zack_Knight___Kartik_A___Sunny_S___Jasmin_Walia___Sonu_Ke_Titu_Ki_Sweety(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/2d86ef43-fd50-468c-9b13-88a36be78b73"></span><span class="item-copy"><span class="item-name">Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4</span><span class="item-meta">96.2 MB · Modified 12/7/2026, 11:13:13 AM · Duration: 3:05</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Casa_Tupka_Anthemo___@YoYoHoneySingh__feat._Priyanshi___Full_Video(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4"><span class="thumb"><img alt="" src="blob:null/ca760a50-1d6e-4320-808c-3e8ac2a0408f"></span><span class="item-copy"><span class="item-name">genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4</span><span class="item-meta">28.9 MB · Modified 12/7/2026, 10:25:35 AM · Duration: 21:18</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete genius_movie_ka_all_songs_vasho_Dev_Kumar_Radhika_Sharma_hindi_songs_New_Arijit_Singh(480p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/68b94afb-43f2-4aba-af52-8b1ef6c61bfe"></span><span class="item-copy"><span class="item-name">Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4</span><span class="item-meta">275.0 MB · Modified 12/7/2026, 10:01:14 AM · Duration: 3:28</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Kallu_New_Song___Tohar_Katil_Ba_Figure___Arvind_Akela_Kallu___New_Bhojpuri_Song___Bhojpuri_Gana(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/6490038a-0fec-4457-b2ed-a9caa8ad64e4"></span><span class="item-copy"><span class="item-name">Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4</span><span class="item-meta">665.6 MB · Modified 12/7/2026, 10:27:06 AM · Duration: 30:45</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Kalyani_X_Shreya_Ghoshal_Mashup__Full_Version____Aasa_Kooda___Majboor___Regular_Vibes(1080p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/33b22add-117a-4d7f-90a4-408cc422693c"></span><span class="item-copy"><span class="item-name">Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm</span><span class="item-meta">461.1 MB · Modified 12/7/2026, 8:42:06 AM · Duration: 2:46</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Nadiyon_Paar_-_8K_4K_Music_Video___Janhvi_Kapoor___Roohi___Sachin-Jigar___Rashmeet,_Shamur,_IP_Singh(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/e7fa7fd5-60c3-4097-90fb-bb19978367fa"></span><span class="item-copy"><span class="item-name">NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4</span><span class="item-meta">263.3 MB · Modified 12/7/2026, 8:38:08 AM · Duration: 3:11</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete NASHA__Full_Video___Tamannaah_B,_Ajay_D,_Riteish_D___Jasmine_S,_Sachet_T,_Jaani___Bhushan_K___RAID_2(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4"><span class="thumb"><img alt="" src="blob:null/84923afe-9e02-4e22-8243-c8b797bdb663"></span><span class="item-copy"><span class="item-name">Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4</span><span class="item-meta">295.7 MB · Modified 12/7/2026, 11:09:33 AM · Duration: 3:39</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Pawan_Singh_New_Song___Raja_Rangbaaz___PowerStar___Official_Video___New_Bhojpuri&nbsp;Song&nbsp;2025(2160p).mp4">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/568cf98c-7a8b-4ed5-9150-133575fdf258"></span><span class="item-copy"><span class="item-name">Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm</span><span class="item-meta">515.3 MB · Modified 12/7/2026, 8:35:47 AM · Duration: 2:52</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Shake_Karaan_-_8K_4K_Music_Video___Nidhhi_Agerwal___Meet_Bros_Ft._Kanika_Kapoor___Munna_Michael(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm"><span class="thumb"><img alt="" src="blob:null/9335ee27-c8db-4b2b-b8be-e696e6d2781a"></span><span class="item-copy"><span class="item-name">Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm</span><span class="item-meta">476.4 MB · Modified 12/7/2026, 8:37:09 AM · Duration: 2:46</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete Taras_-_8K_Video___Munjya___Sharvari___Abhay___Sachin-Jigar,_Jasmine_Sandlas___Amitabh_Bhattacharya(2160p60).webm">Delete</button></div><div class="item" role="button" tabindex="0" aria-label="Play VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4"><span class="thumb"><img alt="" src="blob:null/180a99cf-12c8-4310-bc72-e013bbcf075a"></span><span class="item-copy"><span class="item-name">VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4</span><span class="item-meta">91.8 MB · Modified 12/7/2026, 10:55:36 AM · Duration: 4:07</span></span><button type="button" class="delete-video" title="Permanently delete this video from the folder" aria-label="Permanently delete VIDEO___दवाई_चलता___#Golu_Gold_New_Song___Dawai_Chalata___Smriti_Thakur___Bhojpuri_Song_2023(1080p).mp4">Delete</button></div></div></aside></div><p class="hint">Tip: use the video controls for volume, subtitles and fullscreen. Delete permanently removes a file from the selected folder after confirmation.</p></main>
+<input id="picker" type="file" accept="video/*,.mp4,.webm,.ogg,.mov,.m4v,.mkv,.avi" webkitdirectory="" multiple=""><div class="toast" id="toast" role="status">Unsupported video format or codec.</div>
+<script>
+(() => {
+  const picker = document.querySelector('#picker');
+  const video = document.querySelector('#video');
+  const empty = document.querySelector('#empty');
+  const list = document.querySelector('#list');
+  const searchInput = document.querySelector('#search');
+  const playerPanel = document.querySelector('.main');
+  const layout = document.querySelector('.layout');
+  list.classList.add('grid-view');
+  const title = document.querySelector('#title');
+  const subtitle = document.querySelector('#subtitle');
+  const folderName = document.querySelector('#folderName');
+  const count = document.querySelector('#count');
+  const playButton = document.querySelector('#toggle');
+  const progress = document.querySelector('#progress');
+  const toast = document.querySelector('#toast');
+  let files = [], urls = [], current = -1, toastTimer;
+  // File System Access API handles are required for actual disk deletion.
+  const fileRecords = new Map();
+  const thumbnailCache = new Map();
+  const durationCache = new Map();
+  const durationJobs = new Map(), thumbnailJobs = new Map();
+  const durationQueue = [], thumbnailQueue = [];
+  let activeDurationJobs = 0, activeThumbnailJobs = 0;
+  let playbackRequested = false, ignoreNextPause = false;
+  const MAX_DURATION_JOBS = 3, MAX_THUMBNAIL_JOBS = 1, MAX_THUMBNAILS = 32;
+  let filteredIndices = [];
+  const videoExtensions = /\.(mp4|m4v|webm|ogv|ogg|mov|avi|mkv|3gp)$/i;
+  function showToast(message) { toast.textContent = message; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 3500); }
+  function releaseUrls() { urls.forEach(URL.revokeObjectURL); urls = []; }
+  async function openPicker() {
+    if ('showDirectoryPicker' in window) {
+      try {
+        const directoryHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+        const selectedFiles = [];
+        fileRecords.clear();
+
+        async function collectVideos(dirHandle, relativePath = '') {
+          for await (const [name, handle] of dirHandle.entries()) {
+            if (handle.kind === 'directory') {
+              await collectVideos(handle, relativePath ? `${relativePath}/${name}` : name);
+            } else if (handle.kind === 'file') {
+              const file = await handle.getFile();
+              if (file.type.startsWith('video/') || videoExtensions.test(file.name)) {
+                selectedFiles.push(file);
+                fileRecords.set(file, {
+                  handle,
+                  parent: dirHandle,
+                  name
+                });
+              }
+            }
+          }
+        }
+
+        await collectVideos(directoryHandle);
+        selectedFiles.sort((a, b) =>
+          (a.webkitRelativePath || a.name).localeCompare(
+            b.webkitRelativePath || b.name, undefined,
+            { numeric: true, sensitivity: 'base' }
+          )
+        );
+        loadSelectedFiles(selectedFiles, directoryHandle.name);
+      } catch (error) {
+        if (error && error.name !== 'AbortError') {
+          showToast('Could not access this folder. Check folder permissions and try again.');
+        }
+      }
+    } else {
+      showToast('This browser cannot permanently delete local files. Use a Chromium-based browser such as Chrome or Edge.');
+      picker.click();
+    }
+  }
+
+  function loadSelectedFiles(selectedFiles, rootName) {
+    releaseUrls();
+    thumbnailCache.forEach(url => URL.revokeObjectURL(url));
+    thumbnailCache.clear();
+    durationCache.clear();
+    durationJobs.clear();
+    thumbnailJobs.clear();
+    durationQueue.length = 0;
+    thumbnailQueue.length = 0;
+    searchInput.value = '';
+    files = selectedFiles;
+    files.sort((a,b) => a.name.localeCompare(b.name, undefined, {numeric:true,sensitivity:'base'}));
+    current = -1;
+    document.querySelector('#choose').style.display='';
+    folderName.textContent = rootName || 'Selected folder';
+
+    if (!files.length) {
+      playerPanel.classList.remove('is-visible');
+      layout.classList.remove('has-player');
+      list.innerHTML = '<div class="empty-list">No supported video files were found. Choose a folder with .mp4, .webm, .mov or other video files.</div>';
+      count.textContent = '0 videos';
+      title.textContent = 'Nothing playing yet';
+      subtitle.textContent = 'Choose another folder to continue';
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+      video.style.display='none';
+      empty.style.display='';
+      return;
+    }
+
+    urls = files.map(file => URL.createObjectURL(file));
+    count.textContent = `${files.length} ${files.length === 1 ? 'video' : 'videos'}`;
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    video.style.display='none';
+    empty.style.display='';
+    empty.querySelector('h2').textContent='Select a video to play';
+    empty.querySelector('p').textContent='Your playlist is ready. Choose any video from the list to start playback.';
+    document.querySelector('#choose').style.display='none';
+    title.textContent='Nothing playing yet';
+    subtitle.textContent='Select a video from the playlist';
+    progress.style.width='0%';
+    renderList();
+    play(0, true);
+  }
+
+  document.querySelector('#choose').addEventListener('click', openPicker);
+  document.querySelector('#change').addEventListener('click', openPicker);
+  picker.addEventListener('change', () => {
+    // Fallback for browsers without the File System Access API: browsing only.
+    fileRecords.clear();
+    const selectedFiles = [...picker.files].filter(file =>
+      file.type.startsWith('video/') || videoExtensions.test(file.name)
+    );
+    loadSelectedFiles(selectedFiles, picker.files[0]?.webkitRelativePath?.split('/')[0] || 'Selected folder');
+  });
+
+  async function permanentlyDeleteVideo(index) {
+    const file = files[index];
+    if (!file) return;
+
+    const record = fileRecords.get(file);
+    if (!record) {
+      showToast('Permanent deletion is unavailable for this selection. Reopen the folder in Chrome or Edge and grant edit access.');
+      return;
+    }
+
+    const confirmed = window.confirm(
+      `Permanently delete this video from your device?\n\n${file.name}\n\nThis cannot be undone.`
+    );
+    if (!confirmed) return;
+
+    try {
+      await record.parent.removeEntry(record.name);
+
+      const wasCurrent = index === current;
+      const oldCurrent = current;
+      URL.revokeObjectURL(urls[index]);
+      urls.splice(index, 1);
+      files.splice(index, 1);
+      fileRecords.delete(file);
+
+      const cachedThumbnail = thumbnailCache.get(file);
+      if (cachedThumbnail) URL.revokeObjectURL(cachedThumbnail);
+      thumbnailCache.delete(file);
+      durationCache.delete(file);
+      durationJobs.delete(file);
+      thumbnailJobs.delete(file);
+
+      if (!files.length) {
+        current = -1;
+        playerPanel.classList.remove('is-visible');
+        layout.classList.remove('has-player');
+        video.pause();
+        video.removeAttribute('src');
+        video.load();
+        video.style.display = 'none';
+        empty.style.display = '';
+        title.textContent = 'Nothing playing yet';
+        subtitle.textContent = 'Your folder is now empty';
+        progress.style.width = '0%';
+      } else if (wasCurrent) {
+        current = -1;
+        play(Math.min(index, files.length - 1), true);
+      } else {
+        if (index < oldCurrent) current = oldCurrent - 1;
+        renderList();
+        subtitle.textContent = current >= 0
+          ? `Video ${current + 1} of ${files.length}`
+          : `${files.length} videos remaining`;
+      }
+
+      count.textContent = `${files.length} ${files.length === 1 ? 'video' : 'videos'}`;
+      showToast('Video permanently deleted from your device.');
+    } catch (error) {
+      showToast(error && error.name === 'NotAllowedError'
+        ? 'Folder write permission was denied. Reopen the folder and allow edits.'
+        : 'Could not delete this video. Check that the file is not locked by another application.');
+    }
+  }
+
+  function updateFilteredIndices() {
+    const query = searchInput.value.trim().toLocaleLowerCase();
+    filteredIndices = [];
+    files.forEach((file, index) => {
+      const searchable = `${file.name} ${file.webkitRelativePath || ''}`.toLocaleLowerCase();
+      if(!query || searchable.includes(query)) filteredIndices.push(index);
+    });
+    count.textContent = query
+      ? `${filteredIndices.length} of ${files.length} videos`
+      : `${files.length} ${files.length === 1 ? 'video' : 'videos'}`;
+  }
+
+  function renderList() {
+    updateFilteredIndices();
+    list.replaceChildren();
+    if(!filteredIndices.length) {
+      const message = document.createElement('div');
+      message.className = 'empty-list';
+      message.textContent = files.length ? 'No videos match your search.' : 'Your video files will appear here.';
+      list.append(message);
+      return;
+    }
+
+    // Non-virtualized: keep every filtered playlist item in the DOM.
+    for(const index of filteredIndices) {
+      const file = files[index];
+      const button = document.createElement('div');
+      button.className = 'item' + (index === current ? ' active' : '');
+      button.setAttribute('role', 'button');
+      button.setAttribute('tabindex', '0');
+      button.setAttribute('aria-label', `Play ${file.name}`);
+
+      const thumb = document.createElement('span');
+      thumb.className = 'thumb';
+      const fallback = document.createElement('span');
+      fallback.className = 'thumb-fallback';
+      fallback.textContent = String(index + 1).padStart(2, '0');
+      thumb.append(fallback);
+      button.append(thumb);
+
+      const cachedThumbnail = thumbnailCache.get(file);
+      if(cachedThumbnail) {
+        thumbnailCache.delete(file);
+        thumbnailCache.set(file, cachedThumbnail);
+        const image = document.createElement('img');
+        image.alt = '';
+        image.src = cachedThumbnail;
+        thumb.replaceChildren(image);
+      }
+
+      const copy = document.createElement('span');
+      copy.className = 'item-copy';
+      const name = document.createElement('span');
+      name.className = 'item-name';
+      name.textContent = file.name;
+      const meta = document.createElement('span');
+      meta.className = 'item-meta';
+      const updateMeta = () => {
+        meta.textContent = `${formatBytes(file.size)} · ${formatTimestamp(file.lastModified)} · Duration: ${formatDuration(durationCache.get(file))}`;
+      };
+      if(durationCache.has(file)) updateMeta();
+      else meta.textContent = `${formatBytes(file.size)} · ${formatTimestamp(file.lastModified)} · Duration: Loading…`;
+
+      const updateThumbnail = () => {
+        const previewUrl = thumbnailCache.get(file);
+        if(previewUrl && thumb.isConnected && !thumb.querySelector('img')) {
+          const image = document.createElement('img');
+          image.alt = '';
+          image.src = previewUrl;
+          thumb.replaceChildren(image);
+        }
+      };
+
+      // Duration extraction has its own queue and is never blocked by playback.
+      ensureDuration(file, urls[index], () => {
+        if(meta.isConnected) updateMeta();
+      });
+
+      // Thumbnail work is separate and deliberately limited to one decoder at a time.
+      updateThumbnail();
+      ensureThumbnail(file, urls[index], updateThumbnail);
+      copy.append(name, meta);
+      button.append(copy);
+      if(index === current) {
+        const now = document.createElement('span');
+        now.className = 'now';
+        now.textContent = 'PLAYING';
+        button.append(now);
+      }
+      button.addEventListener('click', () => {
+        play(index, true);
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      });
+      button.addEventListener('keydown', event => {
+        if (event.target === button && (event.key === 'Enter' || event.key === ' ')) {
+          event.preventDefault();
+          play(index, true);
+          window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+      });
+
+      const deleteButton = document.createElement('button');
+      deleteButton.type = 'button';
+      deleteButton.className = 'delete-video';
+      deleteButton.textContent = 'Delete';
+      deleteButton.title = 'Permanently delete this video from the folder';
+      deleteButton.setAttribute('aria-label', `Permanently delete ${file.name}`);
+      deleteButton.addEventListener('click', event => {
+        event.stopPropagation();
+        permanentlyDeleteVideo(index);
+      });
+      button.append(deleteButton);
+      list.append(button);
+    }
+  }
+
+  searchInput.addEventListener('input', () => {
+    list.scrollTop = 0;
+    renderList();
+  });
+
+  function formatBytes(bytes) {
+    if(!Number.isFinite(bytes) || bytes < 0) return 'Size unknown';
+    if(bytes === 0) return '0 B';
+    const units = ['B','KB','MB','GB','TB'];
+    const unit = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
+    return `${(bytes / Math.pow(1024, unit)).toFixed(unit === 0 ? 0 : 1)} ${units[unit]}`;
+  }
+
+  function formatDuration(seconds) {
+    if(!Number.isFinite(seconds) || seconds < 0) return 'Unavailable';
+    const total = Math.floor(seconds);
+    const hours = Math.floor(total / 3600);
+    const minutes = Math.floor((total % 3600) / 60);
+    const secs = total % 60;
+    return hours ? `${hours}:${String(minutes).padStart(2,'0')}:${String(secs).padStart(2,'0')}` : `${minutes}:${String(secs).padStart(2,'0')}`;
+  }
+
+  function formatTimestamp(timestamp) {
+    if(!timestamp) return 'Date unavailable';
+    const date = new Date(timestamp);
+    if(Number.isNaN(date.getTime())) return 'Date unavailable';
+    return `Modified ${date.toLocaleString()}`;
+  }
+
+  function ensureDuration(file, src, onReady) {
+    if(durationCache.has(file)) {
+      onReady?.(durationCache.get(file));
+      return;
+    }
+    if(durationJobs.has(file)) {
+      if(onReady) durationJobs.get(file).callbacks.push(onReady);
+      return;
+    }
+
+    const job = {file, src, callbacks: onReady ? [onReady] : []};
+    durationJobs.set(file, job);
+    durationQueue.push(job);
+    pumpDurationQueue();
+  }
+
+  function pumpDurationQueue() {
+    while(activeDurationJobs < MAX_DURATION_JOBS && durationQueue.length) {
+      const job = durationQueue.shift();
+      if(durationJobs.get(job.file) !== job) continue;
+
+      activeDurationJobs++;
+      createDuration(job.src).then(duration => {
+        if(durationJobs.get(job.file) !== job) return;
+        durationCache.set(job.file, duration);
+        job.callbacks.forEach(callback => callback(duration));
+      }).catch(() => {
+        if(durationJobs.get(job.file) !== job) return;
+        // Cache failure too, so an unsupported/corrupt file is not probed repeatedly.
+        durationCache.set(job.file, NaN);
+        job.callbacks.forEach(callback => callback(NaN));
+      }).finally(() => {
+        if(durationJobs.get(job.file) === job) durationJobs.delete(job.file);
+        activeDurationJobs--;
+        pumpDurationQueue();
+      });
+    }
+  }
+
+  function createDuration(src) {
+    return new Promise(resolve => {
+      const probe = document.createElement('video');
+      probe.preload = 'metadata';
+      probe.muted = true;
+      probe.playsInline = true;
+      let settled = false;
+
+      const finish = duration => {
+        if(settled) return;
+        settled = true;
+        probe.removeAttribute('src');
+        probe.load();
+        resolve(duration);
+      };
+
+      probe.addEventListener('loadedmetadata', () => {
+        finish(Number.isFinite(probe.duration) && probe.duration >= 0 ? probe.duration : NaN);
+      }, {once:true});
+      probe.addEventListener('error', () => finish(NaN), {once:true});
+      probe.src = src;
+      probe.load();
+    });
+  }
+
+  function ensureThumbnail(file, src, onReady) {
+    if(thumbnailCache.has(file)) {
+      onReady?.();
+      return;
+    }
+    if(thumbnailJobs.has(file)) {
+      if(onReady) thumbnailJobs.get(file).callbacks.push(onReady);
+      return;
+    }
+
+    const job = {file, src, callbacks: onReady ? [onReady] : []};
+    thumbnailJobs.set(file, job);
+    thumbnailQueue.push(job);
+    pumpThumbnailQueue();
+  }
+
+  function pumpThumbnailQueue() {
+    while(activeThumbnailJobs < MAX_THUMBNAIL_JOBS && thumbnailQueue.length) {
+      const job = thumbnailQueue.shift();
+      if(thumbnailJobs.get(job.file) !== job) continue;
+
+      activeThumbnailJobs++;
+      createThumbnail(job.src).then(blob => {
+        if(thumbnailJobs.get(job.file) !== job) return;
+        if(blob) {
+          const previewUrl = URL.createObjectURL(blob);
+          thumbnailCache.set(job.file, previewUrl);
+          while(thumbnailCache.size > MAX_THUMBNAILS) {
+            const oldest = thumbnailCache.keys().next().value;
+            URL.revokeObjectURL(thumbnailCache.get(oldest));
+            thumbnailCache.delete(oldest);
+          }
+        }
+        job.callbacks.forEach(callback => callback());
+      }).catch(() => {
+        job.callbacks.forEach(callback => callback());
+      }).finally(() => {
+        if(thumbnailJobs.get(job.file) === job) thumbnailJobs.delete(job.file);
+        activeThumbnailJobs--;
+        pumpThumbnailQueue();
+      });
+    }
+  }
+
+  function createThumbnail(src) {
+    return new Promise(resolve => {
+      const probe = document.createElement('video');
+      probe.preload = 'metadata';
+      probe.muted = true;
+      probe.playsInline = true;
+      let settled = false;
+
+      const finish = blob => {
+        if(settled) return;
+        settled = true;
+        probe.removeAttribute('src');
+        probe.load();
+        resolve(blob || null);
+      };
+
+      probe.addEventListener('error', () => finish(null), {once:true});
+      probe.addEventListener('loadedmetadata', () => {
+        const duration = Number.isFinite(probe.duration) ? probe.duration : NaN;
+        const captureAt = Number.isFinite(duration) && duration > 1
+          ? Math.min(1, duration * 0.1)
+          : 0;
+
+        const capture = () => {
+          try {
+            const width = probe.videoWidth, height = probe.videoHeight;
+            if(!width || !height) return finish(null);
+
+            const canvas = document.createElement('canvas');
+            const scale = Math.min(1, 240 / width);
+            canvas.width = Math.max(1, Math.round(width * scale));
+            canvas.height = Math.max(1, Math.round(height * scale));
+            const context = canvas.getContext('2d');
+            if(!context) return finish(null);
+
+            context.drawImage(probe, 0, 0, canvas.width, canvas.height);
+            canvas.toBlob(blob => finish(blob), 'image/jpeg', 0.65);
+          } catch {
+            finish(null);
+          }
+        };
+
+        if(captureAt === 0) capture();
+        else {
+          probe.addEventListener('seeked', capture, {once:true});
+          try { probe.currentTime = captureAt; } catch { capture(); }
+        }
+      }, {once:true});
+
+      probe.src = src;
+      probe.load();
+    });
+  }
+
+  function play(index, startPlayback) {
+    if(index < 0 || index >= files.length) return;
+
+    // Suppress background preview work before switching the main video.
+    playbackRequested = !!startPlayback;
+    ignoreNextPause = !video.paused;
+    video.pause();
+    current = index;
+    playerPanel.classList.add('is-visible');
+    layout.classList.add('has-player');
+    video.preload = 'metadata';
+    video.src = urls[index];
+    video.style.display = 'block';
+    empty.style.display = 'none';
+
+    title.textContent = files[index].name;
+    subtitle.textContent = `Video ${index + 1} of ${files.length}`;
+    progress.style.width = '0%';
+    renderList();
+
+    if(startPlayback) {
+      video.play().catch(error => {
+        playbackRequested = false;
+        showToast(error && error.name === 'NotAllowedError'
+          ? 'Playback was blocked. Press the play button to start.'
+          : 'This video could not start. Check whether its format is supported by your browser.');
+      });
+    } else {
+      playbackRequested = false;
+    }
+  }
+  document.querySelector('#next').addEventListener('click',()=>{if(files.length) play((current+1)%files.length,true);});
+  document.querySelector('#previous').addEventListener('click',()=>{if(files.length) play((current-1+files.length)%files.length,true);});
+  video.addEventListener('ended',()=>{if(files.length) play((current+1)%files.length,true);});
+  video.addEventListener('timeupdate', () => {
+    progress.style.width = video.duration ? `${video.currentTime / video.duration * 100}%` : '0%';
+  });
+  video.addEventListener('waiting', () => {
+    if(!video.paused) subtitle.textContent = 'Buffering video…';
+  });
+  video.addEventListener('playing', () => {
+    subtitle.textContent = `Video ${current + 1} of ${files.length}`;
+  });
+  video.addEventListener('play', () => {
+    playbackRequested = true;
+    playButton.textContent = '❚❚';
+    playButton.title = 'Pause';
+    playButton.setAttribute('aria-label', 'Pause');
+  });
+  video.addEventListener('pause', () => {
+    playButton.textContent = '▶';
+    playButton.title = 'Play';
+    playButton.setAttribute('aria-label', 'Play');
+    if(ignoreNextPause) {
+      ignoreNextPause = false;
+      return;
+    }
+    playbackRequested = false;
+  });
+  video.addEventListener('error', () => {
+    playbackRequested = false;
+    const code = video.error && video.error.code;
+    const reason = code === 4
+      ? 'Unsupported video format or codec.'
+      : code === 3
+        ? 'Video decoding failed. The file may use a codec your browser cannot decode.'
+        : 'The browser could not read this video file.';
+    showToast(reason);
+  });
+  playButton.addEventListener('click', () => {
+    if(current < 0) { showToast('Select a video from the playlist first.'); return; }
+    if(video.paused) {
+      playbackRequested = true;
+      video.play().catch(() => {
+        playbackRequested = false;
+        showToast('Playback could not start. Check the video format and browser support.');
+      });
+    } else video.pause();
+  });
+  document.querySelector('#shuffle').addEventListener('click',()=>{
+    if(files.length<2){showToast('Choose a folder with at least two videos to shuffle.');return;}
+    const active=files[current];
+    for(let i=files.length-1;i>1;i--){const j=1+Math.floor(Math.random()*i);[files[i],files[j]]=[files[j],files[i]];}
+    current=files.indexOf(active);renderList();showToast('Playlist shuffled.');
+  });
+  window.addEventListener('pagehide', () => {
+    releaseUrls();
+    thumbnailCache.forEach(url => URL.revokeObjectURL(url));
+    thumbnailCache.clear();
+  });
+})();
+</script>
+</body></html>
